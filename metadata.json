@@ -1,0 +1,6 @@
+{
+  "name": "LandslideWatch Nepal",
+  "description": "Native Android monitor for LandslideWatch Nepal providing live access to the landslide monitoring and prediction web portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

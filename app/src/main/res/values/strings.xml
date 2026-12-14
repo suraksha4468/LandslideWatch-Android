@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LandslideWatch Nepal</string>
+    <string name="portal_subtitle">Monitoring &amp; Prediction Portal</string>
+    <string name="loading_portal">Connecting to LandslideWatch Nepal…</string>
+    <string name="loading_portal_hint">Loading real-time monitoring dashboard</string>
+    <string name="error_title">Unable to load portal</string>
+    <string name="error_offline_message">No active internet connection detected. Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="error_load_message">We could not reach the LandslideWatch Nepal web portal right now. Please check your connection and try again.</string>
+    <string name="error_detail_format">Error %1$d: %2$s</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_home">Return to Home Portal</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh page</string>
+    <string name="cd_app_emblem">LandslideWatch Nepal emblem</string>
+    <string name="cd_error_icon">Connection error</string>
+    <string name="no_browser_available">No external app available to open this link.</string>
+</resources>
